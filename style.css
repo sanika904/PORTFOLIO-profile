@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: radial-gradient(circle at top, #3b1d7a, #060014);
+  color: white;
+}
+
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  color: #9f1fe4e9;
+}
+
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+}
+
+
+.hero {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 80px;
+}
+
+.hero-text span {
+  color: #d36bff;
+}
+
+.hero-img img {
+  width: 280px;
+  border-radius: 50%;
+  box-shadow: 0 0 30px #d36bff;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { box-shadow: 0 0 20px #a855f7; }
+  to { box-shadow: 0 0 40px #ec4899; }
+}
+
+button {
+  padding: 10px 25px;
+  background: linear-gradient(90deg, #7c3aed, #ec4899);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
+
+.card {
+  background: linear-gradient(145deg, #1a0f3c, #0c0820);
+  margin: 40px auto;
+  width: 80%;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(169, 85, 247, 0.61);
+  transition: 0.3s;
+  cursor: pointer;
+}
+.card:hover{
+    transform: scale(1.1);
+    box-shadow: 0 0 25px rgba(168,85,247,0.25);
+}
+
+#skills {
+  text-align: center;
+  padding: 50px;
+}
+
+.skill-box span {
+  display: inline-block;
+  margin: 15px;
+  padding: 12px 25px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.skill-box span:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px #d36bff;
+}
+
+
+#projects {
+  padding: 60px 80px;
+ 
+}
+
+.project-item {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 40px;
+  padding: 25px;
+  background: linear-gradient(145deg, #1a0f3c, #0c0820);
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(168,85,247,0.25);
+  cursor: pointer;
+}
+
+.project-item img {
+  width: 240px;
+  border-radius: 15px;
+}
+
+.project-item:hover{
+   transform: scale(1.1);
+   box-shadow: 0 0 25px rgba(168,85,247,0.25);
+   transition: 0.3s;
+}
+
+
+#contact input, textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+
+footer {
+  text-align: center;
+  padding: 20px;
+  opacity: 0.7;
+}
